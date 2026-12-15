@@ -19,6 +19,8 @@ failedmails/
 **/you/res/drawable-anydpi/
 **/light/res/drawable-anydpi/
 **/dark/res/drawable-anydpi/
+**/normal/res/drawable-anydpi/
+**/black/res/drawable-anydpi/
 **/dayNight/res/drawable-anydpi/
 **/dayNight/res/drawable-night-anydpi/
 

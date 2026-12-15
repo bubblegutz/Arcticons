@@ -66,6 +66,7 @@ android {
     productFlavors {
         normal {
             dimension = "variant"
+            minSdk = 29
             resValue  "string", "app_name", "Arcticons"
         }
         normalPlay {

@@ -70,7 +70,7 @@ public class SvgConverter {
             switch (flavor) {
                 case "you"      -> createAdaptive(xmlOutput, targetFile.toString());
                 case "black"    -> createDrawable(xmlOutput, targetFile.toString(), "#000000");
-                case "normal"   -> createDrawable(xmlOutput, targetFile.toString(), "#ffffff");
+                case "normal"   -> createDrawable(xmlOutput, targetFile.toString(), "@color/icon_color");
                 case "dayNight" -> createDrawable(xmlOutput, targetFile.toString(), "@color/icon_color");
                 default         -> throw new IllegalArgumentException("Unknown flavor: " + flavor);
             }

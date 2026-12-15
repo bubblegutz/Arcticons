@@ -4,7 +4,7 @@
     <color name="splashColor">#222222</color>
 
     <!-- Icons -->
-    <color name="icon_color">#fff</color>
+    <color name="icon_color">@android:color/system_accent1_100</color>
     <color name="icon_background_color">#000</color>
 
 </resources>

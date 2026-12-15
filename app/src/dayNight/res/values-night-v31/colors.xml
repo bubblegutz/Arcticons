@@ -8,8 +8,8 @@
     <color name="shortcutIconForeground">#FFF</color>
 
     <!-- Icons -->
-    <color name="icon_color">#FFFFFF</color>
+    <color name="icon_color">@android:color/system_accent1_100</color>
 
     <!-- Clock -->
-    <color name="clockColor">#FFFFFF</color>
+    <color name="clockColor">@android:color/system_accent1_100</color>
 </resources>

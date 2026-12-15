@@ -30,8 +30,8 @@ public class Start {
         final String destDir = switch (flavor) {
             case "you"      -> root.resolve("app/src/you/res/drawable-anydpi").toString();
             case "dayNight" -> root.resolve("app/src/dayNight/res/drawable-anydpi").toString();
-            case "black"    -> root.resolve("app/src/light/res/drawable-anydpi").toString();
-            case "normal"   -> root.resolve("app/src/dark/res/drawable-anydpi").toString();
+            case "black"    -> root.resolve("app/src/black/res/drawable-anydpi").toString();
+            case "normal"   -> root.resolve("app/src/normal/res/drawable-anydpi").toString();
             default         -> null;
         };
 

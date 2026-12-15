@@ -7,10 +7,10 @@
     <color name="shortcutIconForeground">#fff</color>
 
     <!-- Clock -->
-    <color name="clockColor">#fff</color>
+    <color name="clockColor">@android:color/system_accent1_700</color>
 
     <!-- Icons -->
-    <color name="icon_color">#000</color>
+    <color name="icon_color">@android:color/system_accent1_700</color>
     <color name="icon_background_color">#fff</color>
 
 </resources>
